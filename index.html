@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Mr Yuvraj Sahebrao Wagh">
+<meta name="theme-color" content="#183b2c">
+<title>कापूस मित्र | Kapus Mitra – Cotton Farmer's Hub</title>
+<meta name="description" content="Cotton farming guidance, crop observations, quality checklist, farm income calculator and official resources for Maharashtra farmers.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header"><div class="navwrap">
+<a class="brand" href="#home" aria-label="Kapus Mitra home"><span class="brand-mark">✿</span><span><strong>कापूस मित्र</strong><small>KAPUS MITRA</small></span></a>
+<button class="menu-toggle" aria-expanded="false" aria-label="Menu">☰</button>
+<nav aria-label="Main navigation"><a class="nav-link active" href="#home" data-t="home">मुख्यपृष्ठ</a><a class="nav-link" href="#crop" data-t="crop">पीक मार्गदर्शन</a><a class="nav-link" href="#health" data-t="health">कीड व रोग</a><a class="nav-link" href="#quality" data-t="quality">कापूस गुणवत्ता</a><a class="nav-link" href="#market" data-t="market">बाजार व उत्पन्न</a><a class="nav-link" href="#resources" data-t="resources">योजना व मदत</a></nav>
+<div class="lang" aria-label="Language"><button id="mr" class="on" aria-pressed="true">मराठी</button><button id="en" aria-pressed="false">EN</button></div>
+</div></header>
+<main id="home">
+<section class="hero">
+<div class="hero-content wrap"><div class="hero-kicker" data-t="heroKicker">महाराष्ट्रातील कापूस उत्पादक शेतकऱ्यांसाठी</div><h1 data-t="heroTitle">शेत समृद्ध,<br>कापूस दर्जेदार.</h1><p data-t="heroDesc">पेरणीपासून विक्रीपर्यंत — योग्य माहिती, पीक निरीक्षण, गुणवत्ता आणि उत्पन्नाचे नियोजन एकाच ठिकाणी.</p><div class="hero-actions"><a class="btn primary" href="#crop" data-t="startGuide">पीक मार्गदर्शन पहा</a><a class="btn outline" href="#quality" data-t="checkQuality">गुणवत्ता तपासा</a></div>
+<div class="hero-meta"><span class="small-dot"></span><span data-t="heroNote">शेतकऱ्यांसाठी सोपी, द्विभाषिक माहिती</span></div>
+<p class="hero-credit"><span data-t="createdBy">निर्माते</span> · <a href="#creator">Mr Yuvraj Sahebrao Wagh</a></p>
+</div></section>
+<section class="quick wrap" aria-label="Quick tools">
+<a href="https://mausam.imd.gov.in/" target="_blank" rel="noopener" class="quick-item"><span class="quick-icon sun">☀</span><div><strong data-t="weather">हवामान</strong><small data-t="weatherDesc">IMD अंदाज व सूचना</small></div></a>
+<a href="#market" class="quick-item"><span class="quick-icon">₹</span><div><strong data-t="price">बाजारभाव</strong><small data-t="priceDesc">अधिकृत बाजार माहिती</small></div></a>
+<a href="#health" class="quick-item"><span class="quick-icon">✚</span><div><strong data-t="plantHealth">पीक आरोग्य</strong><small data-t="healthDesc">लक्षणे ओळखा</small></div></a>
+<a href="#resources" class="quick-item"><span class="quick-icon">☏</span><div><strong data-t="help">शेतकरी मदत</strong><small data-t="helpDesc">योजना व संपर्क</small></div></a>
+</section>
+<section class="section wrap" id="crop">
+<div class="section-heading"><div><div class="eyebrow" data-t="cropEyebrow">कापूस लागवडीचा प्रवास</div><h2 data-t="cropTitle">पीक अवस्थेनुसार मार्गदर्शन</h2><p data-t="cropSub">आपल्या पिकाची सध्याची अवस्था निवडा व आवश्यक कामांची माहिती घ्या.</p></div></div>
+<div class="stage-grid" id="stages"></div>
+<div class="stage-detail" id="stageDetail" aria-live="polite"></div>
+<p class="note" data-t="cropNote">कालावधी हा साधारण मार्गदर्शक आहे. स्थानिक हवामान, वाण, माती आणि कृषी विभागाच्या ताज्या सल्ल्यानुसार नियोजन करा.</p>
+</section>
+<section class="health-section" id="health"><div class="wrap section">
+<div class="section-heading"><div><div class="eyebrow" data-t="healthEyebrow">वेळीच निरीक्षण, योग्य निर्णय</div><h2 data-t="healthTitle">कीड व रोग ओळखा</h2><p data-t="healthSub">शेतातील दिसणाऱ्या लक्षणांनुसार संभाव्य समस्या आणि पुढील पाऊल जाणून घ्या.</p></div><div class="search-box"><label for="pestSearch" class="sr" data-t="searchLabel">लक्षण किंवा नाव शोधा</label><span>⌕</span><input id="pestSearch" type="search" data-ph="searchPlaceholder" placeholder="नाव किंवा लक्षण शोधा"></div></div>
+<div class="health-filter" id="healthFilter" role="group" aria-label="Crop health filter"><button type="button" class="selected" data-filter="all" data-t="allIssues" aria-pressed="true">सर्व</button><button type="button" data-filter="0" data-t="pestOnly" aria-pressed="false">किडी</button><button type="button" data-filter="1" data-t="diseaseOnly" aria-pressed="false">रोग</button></div><div id="pestGrid" class="pest-grid" aria-live="polite"></div><p class="note" data-t="pestNote">लक्षणे पाहून निश्चित निदान होत नाही. औषध फवारणीचा निर्णय कृषी तज्ज्ञांच्या सल्ल्यानेच घ्या.</p>
+</div></section>
+<section class="section wrap" id="quality"><div class="section-heading"><div><div class="eyebrow" data-t="qualityEyebrow">दर्जेदार कापसासाठी</div><h2 data-t="qualityTitle">कापूस गुणवत्ता तपासणी</h2><p data-t="qualitySub">विक्रीपूर्वी आपल्या कापसाचे साधे दृश्य निरीक्षण करा.</p></div></div>
+<div class="quality-grid"><article class="panel checklist"><h3 data-t="checklistTitle">दृश्य तपासणी यादी</h3><div id="checks"></div><button class="text-btn" id="resetQuality" data-t="reset">पुन्हा सुरू करा</button></article>
+<aside class="panel score-panel"><div class="score-label" data-t="obsStatus">निरीक्षण स्थिती</div><div class="ring" id="ring"><div><strong id="score">0/5</strong><small data-t="completed">पूर्ण</small></div></div><h3 id="scoreMessage" aria-live="polite"></h3><p data-t="qualityCaution">ही प्रमाणित ग्रेड किंवा AI गुणवत्ता चाचणी नाही. फायबरची लांबी, ताकद, मायक्रोनेअर आणि आर्द्रता यासाठी अधिकृत प्रयोगशाळा किंवा खरेदी केंद्राची तपासणी आवश्यक आहे.</p></aside></div>
+</section>
+<section class="market-section" id="market"><div class="wrap section"><div class="section-heading"><div><div class="eyebrow" data-t="marketEyebrow">अधिक माहिती, चांगले नियोजन</div><h2 data-t="marketTitle">बाजारभाव व उत्पन्न नियोजन</h2><p data-t="marketSub">बाजारातील प्रत्यक्ष दर तपासा आणि आपल्या शेतीचा अंदाजित हिशेब करा.</p></div></div>
+<div class="market-grid"><article class="panel market-links"><div class="eyebrow" data-t="officialPrice">अधिकृत बाजारभाव</div><h3 data-t="marketLinksTitle">आजचा कापूस बाजारभाव पहा</h3><p data-t="marketLinksDesc">दर बाजारपेठ, दर्जा आणि तारखेनुसार बदलतात. अधिकृत पोर्टलवर जिल्हा, बाजार व कापूस निवडा.</p><a class="resource-link" href="https://agmarknet.gov.in/" target="_blank" rel="noopener"><span><strong>AGMARKNET</strong><small data-t="agmark">आवक व बाजारभाव</small></span></a><a class="resource-link" href="https://enam.gov.in/" target="_blank" rel="noopener"><span><strong>e-NAM</strong><small data-t="enam">राष्ट्रीय कृषी बाजार</small></span></a><p class="note" data-t="marketNote">या साईटवर थेट बाजारभाव उपलब्ध नाहीत; वरील अधिकृत दुवे वापरा.</p></article>
+<article class="panel calculator"><h3 data-t="calcTitle">शेती उत्पन्न गणक</h3><p data-t="calcSub">आपले अंदाजित आकडे भरा.</p><form id="calcForm"><div class="form-grid"><label><span data-t="area">क्षेत्र (एकर)</span><input id="area" type="number" min="0.01" step="any" required placeholder="2"></label><label><span data-t="yield">उत्पादन (क्विंटल/एकर)</span><input id="yield" type="number" min="0" step="any" required placeholder="8"></label><label><span data-t="rate">दर (₹/क्विंटल)</span><input id="rate" type="number" min="0" step="any" required placeholder="7000"></label><label><span data-t="cost">एकूण खर्च (₹)</span><input id="cost" type="number" min="0" step="any" required placeholder="50000"></label></div><button class="btn green" type="submit" data-t="calculate">उत्पन्न मोजा</button><div class="calc-results" id="calcResults" aria-live="polite" hidden></div></form><p class="note" data-t="calcNote">केवळ आपल्या भरलेल्या आकड्यांवर आधारित अंदाज; प्रत्यक्ष उत्पन्न बदलू शकते.</p></article></div>
+</div></section>
+<section class="section wrap" id="resources"><div class="section-heading"><div><div class="eyebrow" data-t="resourceEyebrow">विश्वसनीय माहिती</div><h2 data-t="resourcesTitle">योजना, हवामान आणि कृषी सल्ला</h2><p data-t="resourcesSub">सरकारी आणि कृषी संशोधन संस्थांच्या अधिकृत सेवांपर्यंत थेट पोहोचा.</p></div></div><div id="resourceGrid" class="resources-grid"></div>
+<div class="support"><div><h3 data-t="expertTitle">शंका असल्यास तज्ज्ञांशी संपर्क साधा.</h3><p data-t="expertDesc">आपल्या तालुका कृषी अधिकारी किंवा जवळच्या कृषी विज्ञान केंद्राकडून स्थानिक पीक सल्ला घ्या.</p></div><a class="btn primary" href="https://icar.gov.in/" target="_blank" rel="noopener" data-t="icarLink">ICAR संकेतस्थळ</a></div>
+</section>
+<section class="creator-section" id="creator"><div class="wrap creator-card"><div class="creator-emblem" aria-hidden="true">YW</div><div><div class="eyebrow" data-t="createdBy">निर्माते</div><h2>Mr Yuvraj Sahebrao Wagh</h2><p class="creator-role">Assistant Professor, VPM’s R. Z. Shah College, Mulund East</p><p>At Post Borkund, Tal. and Dist. Dhule, Maharashtra</p></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><div><a class="brand footer-brand" href="#home"><span class="brand-mark">✿</span><span><strong>कापूस मित्र</strong><small>KAPUS MITRA</small></span></a><p data-t="footerDesc">महाराष्ट्रातील कापूस उत्पादकांसाठी स्वतंत्र माहिती व नियोजन पोर्टल.</p></div><div class="footer-source"><strong data-t="sources">मार्गदर्शनाचे संदर्भ</strong><a href="https://icar.gov.in/sites/default/files/Circulars/ICAR-En-Kharif-Agro-Advisories-for-Farmers-2025.pdf" target="_blank" rel="noopener">ICAR Kharif Agro-Advisories (2025)</a><a href="https://cicr.org.in/" target="_blank" rel="noopener">ICAR-CICR, Nagpur</a><small data-t="footerNote">अधिकृत सरकारी संकेतस्थळ नाही.</small></div></div></footer>
+<script src="app.js" defer></script>
+</body></html>
